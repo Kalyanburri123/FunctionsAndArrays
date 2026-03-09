@@ -1,0 +1,14 @@
+C:\Users\DELL\source\repos\StudentFees\StudentFees\bin\Debug\net8.0\StudentFees.exe
+C:\Users\DELL\source\repos\StudentFees\StudentFees\bin\Debug\net8.0\StudentFees.deps.json
+C:\Users\DELL\source\repos\StudentFees\StudentFees\bin\Debug\net8.0\StudentFees.runtimeconfig.json
+C:\Users\DELL\source\repos\StudentFees\StudentFees\bin\Debug\net8.0\StudentFees.dll
+C:\Users\DELL\source\repos\StudentFees\StudentFees\bin\Debug\net8.0\StudentFees.pdb
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\StudentFees.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\StudentFees.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\StudentFees.AssemblyInfo.cs
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\StudentFees.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\StudentFees.dll
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\refint\StudentFees.dll
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\StudentFees.pdb
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\StudentFees.genruntimeconfig.cache
+C:\Users\DELL\source\repos\StudentFees\StudentFees\obj\Debug\net8.0\ref\StudentFees.dll
